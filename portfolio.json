@@ -1,0 +1,58 @@
+{
+  "footer": {
+    "year": 2027,
+    "owner": "Peter Gain",
+    "rights": "All Rights Reserved."
+  },
+  "projects": [
+    {
+      "title": "Hash Lab",
+      "description": "Cryptographic hash generator and file/text integrity verification utility.",
+      "url": "https://peterthamu.github.io/HashLab/index.html"
+    },
+    {
+      "title": "InspectPhishing",
+      "description": "Client-side URL & QR code phishing triage scanner with heuristic scoring and defanging.",
+      "url": "https://peterthamu.github.io/InspectPhishing/index.html"
+    }
+  ],
+  "education": [
+    {
+      "period": "2023 - Present",
+      "degree": "Bachelor of Engineering",
+      "certificate": "BE Certificate in IT",
+      "school": "SAL College of Engineering, GTU",
+      "color": "orange"
+    },
+    {
+      "period": "2017 - 2021",
+      "degree": "Secondary Education",
+      "certificate": "Diploma in Science",
+      "school": "Bright Boma Star High School",
+      "color": "gold"
+    },
+    {
+      "period": "2008 - 2015",
+      "degree": "Primary Education",
+      "certificate": "",
+      "school": "Pibor Boys Primary School",
+      "color": "gold"
+    }
+  ],
+  "career": [
+    {
+      "period": "Seeking Internship",
+      "role": "Cyber Security | Web Development | IT support",
+      "company": "Company Name",
+      "color": "gold"
+    }
+  ],
+  "skills": [
+    "Web Development",
+    "Graphic Design",
+    "Penetration Testing",
+    "Digital Marketting",
+    "Problem Solving",
+    "IT Support "
+  ]
+}

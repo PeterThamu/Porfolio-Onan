@@ -1,0 +1,74 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" type="image/svg+xml" href="/Images/favicon.svg" />
+    <title>Contact Me</title>
+    <link href="mystyles.css" rel="stylesheet">
+ </head>
+ <body>
+      <nav id="menu">
+    <h1>Peter Gain Portfolio</h1>
+    </nav>
+    <!-- CONTACT FORM -->
+      <section id="ContactForm">
+        <h2>Let's Connect</h2>
+        <p>Have an opportunity, project, or question? Send me a message.</p>
+
+        <form id="contactForm">
+          <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New Portfolio Contact">
+
+          <input type="checkbox" name="botcheck" style="display:none;">
+
+          <div class="form-group">
+            <label for="contactName">Your Name *</label>
+            <input type="text" id="contactName" name="name"
+                   placeholder="Enter your name" required maxlength="100">
+          </div>
+
+          <div class="form-group">
+            <label for="contactCompany">Company / Organisation</label>
+            <input type="text" id="contactCompany" name="company"
+                   placeholder="Optional" maxlength="150">
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">Email Address *</label>
+            <input type="email" id="contactEmail" name="email"
+                   placeholder="you@example.com" required maxlength="254">
+          </div>
+
+          <div class="form-group">
+            <label for="contactReason">Reason for Contact *</label>
+            <select id="contactReason" name="reason" required>
+              <option value="">Select a reason</option>
+              <option value="Internship Opportunity">Internship Opportunity</option>
+              <option value="Job Opportunity">Job Opportunity</option>
+              <option value="Freelance Project">Freelance Project</option>
+              <option value="Technical Collaboration">Technical Collaboration</option>
+              <option value="Other Enquiry">Other Enquiry</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Your Message *</label>
+            <textarea id="contactMessage" name="message"
+                      rows="5" placeholder="Write your message here..."
+                      required maxlength="3000"></textarea>
+          </div>
+
+          <button type="submit" id="contactSubmit" class="Hrm">
+            Send Message
+          </button>
+
+          <p id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+        <footer>
+    <p id="footerText">&copy; 2026 Peter Gain. All Rights Reserved.</p>
+  </footer>
+ </body>
+ </html>
+ 
+ 

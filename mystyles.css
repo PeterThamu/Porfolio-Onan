@@ -1,0 +1,789 @@
+
+/* =========================================================
+   PETER GAIN PORTFOLIO
+   Unified Ivory, Sage & Forest Green Design
+   ========================================================= */
+
+
+/* =========================================================
+   1. GLOBAL SETTINGS
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 78px 28px 20px;
+    background-color: #F4F2EC;
+    color: #202B29;
+}
+
+::selection {
+    background-color: #245B4A;
+    color: #FFFFFF;
+}
+
+a,
+a:visited {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* =========================================================
+   2. FIXED TOP NAVIGATION
+   ========================================================= */
+
+#menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    min-height: 58px;
+    padding: 8px 28px;
+    background-color: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid #DCE3DC;
+    box-shadow: 0 3px 14px rgba(32, 43, 41, 0.06);
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#menu h1 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: #245B4A;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #FFFFFF;
+}
+
+.navigations {
+    padding: 6px 12px;
+    font-size: 0.92rem;
+    font-weight: bold;
+    color: #202B29;
+    border-radius: 6px;
+    transition: 0.25s ease;
+}
+
+.navigations:hover {
+    cursor: pointer;
+    color: #245B4A;
+    background-color: #E2EDE6;
+}
+
+
+/* Hamburger button */
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 38px;
+    height: 36px;
+    padding: 8px 7px;
+    background-color: #E2EDE6;
+    border: 1px solid #DCE3DC;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background-color: #245B4A;
+    border-radius: 2px;
+    transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+/* Hamburger transforms into X */
+
+.nav-toggle.open span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.nav-toggle.open span:nth-child(2) {
+    opacity: 0;
+}
+
+.nav-toggle.open span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+
+/* =========================================================
+   3. MAIN TWO-COLUMN LAYOUT
+   ========================================================= */
+
+.portfolio-grid {
+    width: 80%;
+    max-width: none;
+    margin: 0;
+
+    display: grid;
+    grid-template-columns: 350px minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+
+/* =========================================================
+   4. LEFT PROFILE SIDEBAR
+   ========================================================= */
+
+.left-sidebar {
+    position: sticky;
+    top: 74px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#profile {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3DC;
+    border-top: 4px solid #245B4A;
+    border-radius: 12px;
+    padding: 20px 18px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+
+    box-shadow: 0 5px 20px rgba(32, 43, 41, 0.06);
+}
+
+#pp {
+    width: 35%;
+    height: 45%;
+    border-radius: 10px;
+    border: 2px solid #245B4A;
+    overflow: hidden;
+}
+
+#myprofile {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+
+h1 {
+    font-size: 1.65rem;
+    color: #245B4A;
+    margin: 0;
+}
+
+#introduction {
+    background-color: #E2EDE6;
+    color: #202B29;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 0.82rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.motto {
+    color: #245B4A;
+    font-weight: bold;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin: 0;
+}
+
+
+/* Profile buttons */
+
+.profile-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+    margin-top: 4px;
+}
+
+.Hrm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #245B4A;
+    color: #FFFFFF;
+    border-radius: 6px;
+    padding: 8px 10px;
+    min-height: 40px;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+button {
+    font-size: 0.88rem;
+    font-weight: bold;
+    border: none;
+    background: none;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.Hrm:hover {
+    background-color: #194638;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(36, 91, 74, 0.18);
+}
+
+
+/* =========================================================
+   5. SOCIAL MEDIA / CONTACTS SIDEBAR
+   ========================================================= */
+
+#Contacts {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3DC;
+    border-left: 4px solid #245B4A;
+    border-radius: 10px;
+    padding: 16px 18px;
+    box-shadow: 0 5px 20px rgba(32, 43, 41, 0.06);
+}
+
+#contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 0.88rem;
+}
+
+.contact-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #DCE3DC;
+    padding-bottom: 6px;
+}
+
+.contact-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.contact-label {
+    color: #245B4A;
+    font-weight: bold;
+}
+
+
+/* =========================================================
+   6. RIGHT CONTENT AREA
+   ========================================================= */
+
+.right-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+#AboutMe,
+#Projects,
+#Education,
+#Career,
+#Skills,
+#ContactForm {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE3DC;
+    border-left: 4px solid #245B4A;
+    border-radius: 10px;
+    padding: 18px 20px;
+    scroll-margin-top: 74px;
+    box-shadow: 0 5px 20px rgba(32, 43, 41, 0.06);
+}
+
+
+/* =========================================================
+   7. HEADINGS AND TEXT
+   ========================================================= */
+
+h2 {
+    font-size: 1.35rem;
+    font-weight: bold;
+    color: #245B4A;
+    margin: 0 0 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+h3 {
+    color: #202B29;
+    font-size: 1rem;
+    margin: 2px 0 4px;
+}
+
+.sub-tag {
+    text-align: center;
+    margin: 5rem;
+    font-size: 0.75rem;
+    background-color: #E2EDE6;
+    color: #66736D;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+
+/* =========================================================
+   8. ABOUT ME
+   ========================================================= */
+
+#mystory {
+    color: #66736D;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+#mystory p {
+    margin: 0 0 10px;
+}
+
+#mystory p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   9. PROJECTS
+   ========================================================= */
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.projectcards {
+    background-color: #F8F8F4;
+    border: 1px solid #DCE3DC;
+    border-radius: 8px;
+    padding: 16px;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    transition: 0.25s ease;
+}
+
+.projectcards:hover {
+    transform: translateY(-3px);
+    border-color: #245B4A;
+    box-shadow: 0 6px 18px rgba(32, 43, 41, 0.08);
+}
+
+.projectcards h4 {
+    color: #245B4A;
+    font-size: 1.08rem;
+    margin: 0 0 6px;
+}
+
+.projectcards p {
+    color: #66736D;
+    font-size: 0.86rem;
+    line-height: 1.45;
+    margin: 0 0 12px;
+}
+
+.card-cta {
+    color: #245B4A;
+    font-size: 0.84rem;
+    font-weight: bold;
+}
+
+.links {
+    font-weight: bold;
+    color: #245B4A;
+    transition: color 0.2s ease;
+}
+
+.links:hover {
+    color: #194638;
+}
+
+
+/* =========================================================
+   10. EDUCATION AND CAREER
+   ========================================================= */
+
+.split-row {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.stacked-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.education-item,
+.careerpath {
+    background-color: #F8F8F4;
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #DCE3DC;
+}
+
+.education-item p,
+.careerpath p {
+    color: #66736D;
+    font-size: 0.86rem;
+    margin: 0;
+}
+
+.year-tag {
+    font-size: 0.78rem;
+    font-weight: bold;
+    display: block;
+    color: #245B4A;
+}
+
+
+/* =========================================================
+   11. SKILLS
+   ========================================================= */
+
+#Skillslists ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+#Skillslists li {
+    background-color: #F8F8F4;
+    color: #202B29;
+    font-size: 0.85rem;
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border-left: 3px solid #245B4A;
+}
+
+
+/* =========================================================
+   12. CONTACT FORM
+   ========================================================= */
+
+#ContactForm {
+  
+    border-left: 4px solid #245B4A;
+}
+
+#ContactForm > p {
+    color: #66736D;
+    margin-bottom: 22px;
+}
+
+#ContactForm a {
+    color: #245B4A;
+    font-weight: bold;
+}
+
+#ContactForm a:hover {
+    color: #194638;
+}
+
+#contactForm {
+  display: flex;
+  justify-content: left;
+  align-items: left;
+  width:50%;
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    color: #202B29;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #DCE3DC;
+    border-radius: 8px;
+    background-color: #F8F8F4;
+    color: #202B29;
+    font: inherit;
+    outline: none;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #245B4A;
+    box-shadow: 0 0 0 3px rgba(36, 91, 74, 0.10);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+#contactSubmit {
+    align-self: flex-start;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: #245B4A;
+    color: #FFFFFF;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+}
+
+#contactSubmit:hover:not(:disabled) {
+    background-color: #194638;
+    transform: translateY(-2px);
+}
+
+#contactSubmit:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+#formStatus {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   13. FOOTER
+   ========================================================= */
+
+footer {
+    width: 100%;
+    max-width: none;
+    margin: 24px 0 0;
+    text-align: center;
+    font-size: 0.88rem;
+    font-weight: bold;
+    color: #66736D;
+    padding: 14px 0;
+    border-top: 1px solid #DCE3DC;
+}
+
+
+/* =========================================================
+   14. FOCUS ANIMATION
+   ========================================================= */
+
+.focus-section {
+    animation: focusSection 1.5s ease;
+}
+
+@keyframes focusSection {
+    0% {
+        box-shadow: 0 0 0 0 rgba(36, 91, 74, 0);
+    }
+
+    35% {
+        box-shadow: 0 0 0 4px rgba(36, 91, 74, 0.22);
+    }
+
+    100% {
+        box-shadow: 0 5px 20px rgba(32, 43, 41, 0.06);
+    }
+}
+
+
+/* =========================================================
+   15. TABLET NAVIGATION
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 76px 16px 20px;
+    }
+
+    #menu {
+        padding: 10px 18px;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+
+        padding: 12px 18px 16px;
+        background-color: #FFFFFF;
+        border-bottom: 1px solid #DCE3DC;
+        box-shadow: 0 12px 24px rgba(32, 43, 41, 0.08);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .navigations {
+        padding: 10px 12px;
+        border-radius: 6px;
+        text-align: left;
+    }
+}
+
+
+/* =========================================================
+   16. MOBILE LAYOUT
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 76px 16px 20px;
+    }
+
+    .portfolio-grid {
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .left-sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    .right-content {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .split-row {
+        grid-template-columns: 1fr;
+    }
+
+    .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    #Skillslists ul {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #ContactForm {
+        padding: 18px;
+        width: 100%;
+    }
+
+    #contactSubmit {
+        width: 100%;
+    }
+
+    footer {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   17. ACCESSIBILITY AND INTERACTION
+   ========================================================= */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid #245B4A;
+    outline-offset: 3px;
+}
+
+
+/* Consistent transitions */
+
+#profile,
+#Contacts,
+#AboutMe,
+#Projects,
+#Education,
+#Career,
+#Skills,
+#ContactForm {
+    transition: box-shadow 0.2s ease,
+                border-color 0.2s ease;
+}
+#ntskills{
+  border-radius:5px;
+  padding:10px;
+
+    border-left: 4px solid #245B4A;
+  background-color: white;
+}
+#Otherskills{
+  background-color:#F4F2EC;
+font-size: 1em;
+
+}
