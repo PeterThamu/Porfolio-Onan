@@ -13,7 +13,7 @@
     {
       "title": "InspectPhishing",
       "description": "Client-side URL & QR code phishing triage scanner with heuristic scoring and defanging.",
-      "url": "https://peterthamu.github.io/InspectPhishing/index.html"
+      "url": "https://peterthamu.github.io/inspect-phishing/"
     }
   ],
   "education": [
