@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="icon" type="image/svg+xml" href="Images/favicon.svg" />
+  <link href="mystyles.css" rel="stylesheet">
+
+  <title>Peter Gain Portfolio</title>
+</head>
+
+<body>
+
+  <!-- Fixed Top Navigation -->
+  <nav id="menu">
+    <h1>Peter Gain Portfolio</h1>
+
+    <button type="button" id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <div id="navLinks" class="nav-links">
+      <a href="#profile" class="navigations">Profile</a>
+      <a href="#AboutMe" class="navigations">About Me</a>
+      <a href="#Projects" class="navigations">Projects</a>
+      <a href="#Education" class="navigations">Education</a>
+      <a href="#Career" class="navigations">Career</a>
+      <a href="#Skills" class="navigations">Skills</a>
+      <a href="#Contacts" class="navigations">Contacts</a>
+    </div>
+  </nav>
+
+  <main class="portfolio-grid">
+
+    <!-- LEFT COLUMN: Sticky Profile & Contacts Sidebar -->
+    <aside class="left-sidebar">
+      <div id="profile">
+        <div id="pp">
+          <img id="myprofile" src="images/pp1.jpg" width="130" height="165" alt="Peter Gain">
+        </div>
+
+        <p style="color: #dc6b20; font-weight: bold; font-size: 0.95rem; margin: 0;">Areas of Interest</p>
+        <h3 id="introduction">Cyber Security | Web Development | Hardware Maintenance and Networking | Internet of things</h3>
+        <p class="motto">"Laziness is a state of mind not inability to do work"</p>
+
+        <div class="profile-buttons">
+         <a href="contactform.html" class="Hrm">
+  <button type="button">Contact Me</button>
+</a>
+
+          <a href="files/Peter-Cv.pdf" onclick="showMessage()" download>
+            <div class="Hrm">
+              <button type="button">Download CV</button>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contacts tucked neatly under Profile on the left -->
+     <!-- Social Media -->
+<section id="Contacts">
+  <h2>Social Media</h2>
+
+  <div id="contacts">
+    <div class="contact-row">
+      <span class="contact-label">LinkedIn:</span>
+      <a class="links"
+         href="https://www.linkedin.com/in/peter-gain-thamu-amor-3a395a11b/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Visit Profile →
+      </a>
+      
+    </div>
+  </div>
+</section>
+    </aside>
+
+    <!-- RIGHT COLUMN: Compact Bento Sections -->
+    <div class="right-content">
+
+      <!-- About Me -->
+      <section id="AboutMe">
+        <h2>About Me</h2>
+        <div id="mystory">
+          <p>
+            I am an Information Technology engineering student with a strong interest in cybersecurity, web development, and software development. I enjoy understanding how systems work, exploring technical challenges, and building practical solutions.
+          </p>
+          <p>
+            Beyond engineering, I practice photography and graphic design—combining analytical thinking with visual creativity to solve real-world problems.
+          </p>
+        </div>
+      </section>
+
+      <!-- Projects (Populated by portfolio.json) -->
+      <section id="Projects">
+        <h2>Projects</h2>
+        <div id="projectsContainer" class="projects-container"></div>
+      </section>
+
+      <!-- Side-by-Side Row: Education (Left) + Career & Skills (Right) -->
+      <div class="split-row">
+
+        <section id="Education">
+          <h2>Education</h2>
+          <div id="educationTimeline" class="timeline"></div>
+        </section>
+
+        <div class="stacked-column">
+          <section id="Career">
+            <h2>Career</h2>
+            <div id="careerContainer"></div>
+          </section>
+
+          <section id="Skills">
+            <h2>Skills</h2>
+            <div id="Skillslists">
+              <ul id="skillsList"></ul>
+            </div>
+          </section>
+          <section>
+
+            
+          </section>
+       
+        </div>
+
+      </div>
+            </div> 
+
+      
+      </section>
+
+    </div> 
+    </div>
+
+  </main>
+
+  <footer>
+    <p id="footerText">&copy; 2026 Peter Gain. All Rights Reserved.</p>
+    
+        
+            <p>Developed by | <b>Peter Gain Thamu</b> </p>
+  </footer>
+
+  <script src="pfscripts.js"></script>
+</body>
+</html>
