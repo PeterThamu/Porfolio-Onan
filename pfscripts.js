@@ -1,5 +1,5 @@
 function showMessage() {
-    const file = "../Files/Peter-Cv.pdf";
+    const file = "../files/Peter-Cv.pdf";
 
     fetch(file, { method: "HEAD" })
         .then(response => {
